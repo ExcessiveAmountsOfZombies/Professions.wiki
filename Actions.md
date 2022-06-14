@@ -30,5 +30,6 @@ An action goes in the "actions" array in the datapack and can be defined like so
 The types include `"break_block"`, `"place_block"`, `"tnt_destroy"`, `"kill_entity"`, `"catch_fish"`, `"craft_item"`, `"take_smelted_item"`, `"on_item_smelted"`, `"brew"`, `"enchant"`, `"breed"`, `"tame"`, `"villager_trade"`
 
 Read more about conditions [here]()
+
 Read more about rewards [here]()
 
