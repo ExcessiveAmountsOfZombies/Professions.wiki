@@ -1,6 +1,6 @@
 In 0.3.0+ Professions includes a datapack creator.
 
-The creator can be accessed with >>WIP<<
+The creator can be accessed by opening your control menu first and then adding a keybind for "Open Datapack Creator." The menu is unbound by default.
 
 ## Adding Entries
 
